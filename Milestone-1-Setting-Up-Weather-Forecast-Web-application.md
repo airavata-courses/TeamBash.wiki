@@ -1,7 +1,7 @@
 Team Members:
 
-Janak Bhalla
-Manikandan Murugesan
-Raghuveer Raavi
-Sruthi Ramesh Vani
+Janak Bhalla <br>
+Manikandan Murugesan <br>
+Raghuveer Raavi <br>
+Sruthi Ramesh Vani <br>
 
