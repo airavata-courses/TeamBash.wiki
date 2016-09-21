@@ -1,9 +1,9 @@
 #Data Ingestor Responsibilities: 
 1. Accept users input and return an acknowledgement.
 2. Outputs a Data file URL
-    – Refer to https://aws.amazon.com/noaa-big-data/nexrad/  
-   • /<Year>/<Month>/<Day>/<NEXRAD Station>/<filename>  
-   • <filename> is the name of the file containing the data (compressed with gzip).  
+   * Refer to https://aws.amazon.com/noaa-big-data/nexrad/  
+   * '/<Year>/<Month>/<Day>/<NEXRAD Station>/<filename>'  
+   * '<filename>' is the name of the file containing the data (compressed with gzip).  
     The file name has more precise timestamp information.
 3. Advanced Track  
    – Real Time triggers using Amazon Simple Queue Service or Amazon Lambda NoOps.  
