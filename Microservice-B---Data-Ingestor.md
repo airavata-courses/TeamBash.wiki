@@ -14,7 +14,6 @@
                              '/userid/year/month/day/station-code/'
      Output             : A download url of the given form : 
                          'https://noaa-nexrad-level2.s3.amazonaws.com/year/month/day/station-code/filename.gz'              
-     
      Functionality      : Once the input to the service matches with @app.route pattern, 
                           the function _generateMyURL()_ will be invoked.
                           This function will take _year,month,day and station-code_ from the request 
