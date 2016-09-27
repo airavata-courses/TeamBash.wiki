@@ -6,7 +6,7 @@
 #Data Ingestor Specifications:
   **1. Language/Framework :** Java/DropWizard  
   
-   **2. Input              :** The API Gateway can invoke any of the following three services:
+  **2. Input           :** The API Gateway can invoke any of the following three services:
                                When the API gateway calls the login module with BasicAuth:  
                                     '/loginUser'
                                
