@@ -8,6 +8,4 @@
 1. **Language/Framework:** Java/Jersey
 2. **Input:** The _kml_ data returned by the Storm Detection microservice
 3. **Output:** Spatial Clusters
-4. **Functionality:** << implemetation details goes here >>
-5. **Implementation Details:** Since this is being a basic track, we are just mocking it up to generate dummy clusters, instead of actually porting to an _C++ Library_ and performing computations. The final output from the microservice would be a spatial clusters.
-6. **Testing Details:** << testing details goes here >>
+4. **Implementation Details:** Since this is being a basic track, we are just mocking it up to generate dummy clusters, instead of actually porting to an _C++ Library_ and performing computations. The final output from the microservice would be a spatial clusters.
