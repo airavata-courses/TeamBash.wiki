@@ -36,7 +36,7 @@ Possible scenarios with the output are as follows:
 *	**Case 1:** When run weather forecast doesn’t forecast any storms, then the output will be something like “Good news! There are no storms predicted, Are we running today?”
 *	**Case 2:** If it forecasts any storms it will output a kml data file containing Radar info with Hail and so on.
 *	**Case 3:** Forecast Trigger microservice randomly decides whether or not to run the forecast. If it decides not to run the forecast, it will return a flag false and displays on the browser.
-*	**Case 4:** Storm detection module will return a dummy kml , whenever there is enough data to characterize a storm, otherwise it would return an empty message with 206 HTTP status code, which looks something like “{"code":206,"message":"http://localhost:34000/getKml/noaa-nexrad-level2.s3.amazonaws.com/1996/06/06/KABR/KABR19960606_000202.gz"}”.
+*	**Case 4:** Storm detection module will return a dummy kml , whenever there is enough data to characterize a storm, otherwise it would return an empty message with 206 HTTP status code, which looks something like {"code":206,"message":"http://localhost:34000/getKml/noaa-nexrad-level2.s3.amazonaws.com/1996/06/06/KABR/KABR19960606_000202.gz"}.
 
 Lastly to check if the registry micro service is effectively logging all the events, Open Terminal and type in the following:
 * mysql --host=teambash.cfofssvi9hbo.us-west-2.rds.amazonaws.com --port=3306 --user=admin --password=password TeamBash
