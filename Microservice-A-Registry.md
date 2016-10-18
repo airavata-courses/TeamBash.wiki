@@ -3,7 +3,7 @@
    2. Starts a log for the given user and the requested microservice when the api-gateway calls the startLog function
    3. Logs the end time for the given log row when the api-gateway calls the endLog function
 
-#Data Ingestor Specifications:
+#Registry Specifications:
   **1. Language/Framework :** Java/DropWizard  
   
   **2. Input           :** The API Gateway can invoke any of the following three services:
