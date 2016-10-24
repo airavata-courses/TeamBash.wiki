@@ -10,7 +10,7 @@ Java: Maven, Jersey for REST APIs<br>
 Python: FLASK for python<br>
 CI/CD: TRAVIS CI, AWS S3, AWS CodeDeploy, AWS EC2, Docker<br>
 Database: MySQL<br>
-Testing: <br>
+Testing: SOAP UI, Junit<br>
 OAuth: Google Services<br>
 
 #Containerization:
@@ -22,6 +22,7 @@ We have used Google services for performing OAuth.
 
 #Testing:
 We have added unit test cases for each of the microservices.
+We have written a service called "Monitor" which performs end to end testing on the product. The capacity testing results can be found from the link - 
 
 #Demo:
 
