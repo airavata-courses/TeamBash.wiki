@@ -25,7 +25,7 @@ We have added unit test cases for each of the microservices.
 We have written a service called "Monitor" which performs end to end testing on the product. The capacity testing results can be found from the following -
 
 Storm Detection <br>
-<img src="http://imgur.com/qeH0cxo" />
+<img src="http://www.i.imgur.com/qeH0cxo" />
 #Demo:
 
 UI can be accessed using url - http://ec2-52-25-123-69.us-west-2.compute.amazonaws.com:9001/home/. Login using your Google Account.
