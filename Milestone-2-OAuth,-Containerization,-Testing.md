@@ -1,0 +1,31 @@
+# Team Members:
+
+Janak Bhalla <br>
+Manikandan Murugesan <br>
+Raghuveer Raavi <br>
+Sruthi Ramesh Vani <br>
+
+# Tools Used:
+Java: Maven, Jersey for REST APIs<br>
+Python: FLASK for python<br>
+CI/CD: TRAVIS CI, AWS S3, AWS CodeDeploy, AWS EC2, Docker<br>
+Database: MySQL<br>
+Testing: <br>
+OAuth: Google Services<br>
+
+#Containerization:
+Each microservice is contained in separate Docker. Before building a docker image it checks on the instance if docker is installed or not. If not, it installs docker and removes the already running service.
+After that, it builds the docker image and runs it on the service.<br>
+
+#OAuth:
+We have used Google services for performing OAuth.
+
+#Testing:
+We have added unit test cases for each of the microservices.
+
+#Demo:
+
+UI can be accessed using url - http://ec2-52-25-123-69.us-west-2.compute.amazonaws.com:9001/home/. Login using your Google Account.
+
+
+
