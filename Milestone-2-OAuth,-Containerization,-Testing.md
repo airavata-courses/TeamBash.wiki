@@ -24,7 +24,7 @@ We have used Google services for performing OAuth.
 We have added unit test cases for each of the microservices.
 We have written a service called "Monitor" which performs end to end testing on the product. The capacity testing results can be found from the following -
 
-<a href="//imgur.com/UqmTA"></a>
+<blockquote class="imgur-embed-pub" lang="en" data-id="i8uGicx"><a href="//imgur.com/i8uGicx">Data Ingestor Load Testing</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 #Demo:
 
