@@ -21,7 +21,10 @@ After that, it builds the docker image and runs it on the service.<br>
 We have used Google services for performing OAuth.
 
 #Testing:
-We have added unit test cases for each of the microservices.
+We have added unit test cases for each of the microservices. To run the end to end testing, all one has to do is send a request to the url http://52.25.123.69:8999/monitor
+
+Depending on whether all the services are running or not, the respective message will be displayed to the user.
+
 We have written a service called "Monitor" which performs end to end testing on the product. The capacity testing results can be found from the following -
 
 <blockquote class="imgur-embed-pub" lang="en" data-id="i8uGicx"><a href="//imgur.com/i8uGicx">Data Ingestor Load Testing</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
