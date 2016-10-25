@@ -18,7 +18,7 @@ Each microservice is contained in separate Docker. Before building a docker imag
 After that, it builds the docker image and runs it on the service.<br>
 
 #OAuth:
-We have used Google services for performing OAuth.
+We have used Google services for performing OAuth. More details can be found from the <a href="https://github.com/airavata-courses/TeamBash/wiki/Security:-OpenID-Connect-and-OAuth">page</a>
 
 #Testing:
 We have added unit test cases for each of the microservices. To run the end to end testing, all one has to do is send a request to the url http://52.25.123.69:8999/monitor
