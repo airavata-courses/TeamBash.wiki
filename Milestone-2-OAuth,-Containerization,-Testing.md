@@ -25,7 +25,9 @@ We have added unit test cases for each of the microservices. To run the end to e
 
 Depending on whether all the services are running or not, the respective message will be displayed to the user.
 
-We have written a service called "Monitor" which performs end to end testing on the product. The capacity testing results can be found from the following -
+We have written a service called "Monitor" which performs end to end testing on the product. The service sends the possible input the user can send to the first service. Whatever output is returned from the first service is passed over to the second service and so on. It does end to end testing as well as acceptance testing for the possible input. Incase a service fails, it notifies the user which service fails so that it could help with debugging.
+
+For the capacity testing part, we flooded each of our services by sending requests using SOAP-UI software. The number of threads which sent the requests and the corresponding results can be found in the graph. We tried breaking our services and but unfortunately we weren't able to. We tried different cases. But the request time that was mentioned in the instructions was causing a timeout error and we weren't able to find a work around for that. So instead we tried sending multiple requests at the same time and the system handled it. The capacity testing results can be found from the following -
 
 <blockquote class="imgur-embed-pub" lang="en" data-id="i8uGicx"><a href="//imgur.com/i8uGicx">Data Ingestor Load Testing</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 <br>
